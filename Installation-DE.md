@@ -2,7 +2,7 @@
 
 ### Warnung! Diese Software ist noch unter entwicklung. Alpha Version. Nicht zum produktivem Einsatz empfohlen.
 
-1. heinerCMS downloader
+1. heinerCMS downloaden
 2. Enpacken sie heinerCMS in ihren Webspace (zum Beispiel in XAMPP htdocs-directory)
 3. Installieren sie die Datenbank. Zum Beispiel im terminal mysql -u root -pPassword < Path/to/heinerCMS/_install_/project_db.sql
 4. Erstellen Sie einen Benutzer in SQL. Zum Beispiel:
