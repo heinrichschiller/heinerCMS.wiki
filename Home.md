@@ -5,3 +5,8 @@
 * [[Installation/EN]]
 * [[Installation/DE]]
 * [[Installation/RU]]
+
+### Developers
+* [[English]]
+* [[German]]
+* [[Russian]]
